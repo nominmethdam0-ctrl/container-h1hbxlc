@@ -1,3 +1,15 @@
+# v0.0.2 (Thu Nov 20 2025)
+
+#### ⚠️ Pushed to `main`
+
+- Update deploy.yml ([@nominmethdam0-ctrl](https://github.com/nominmethdam0-ctrl))
+
+#### Authors: 1
+
+- Nominmethdam ([@nominmethdam0-ctrl](https://github.com/nominmethdam0-ctrl))
+
+---
+
 # v0.0.1 (Thu Nov 20 2025)
 
 :tada: This release contains work from a new contributor! :tada:
